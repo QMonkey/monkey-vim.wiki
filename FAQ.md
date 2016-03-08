@@ -9,6 +9,7 @@
 '-isystem',
 '/usr/include/c++/4.8'
 ```
+
 #### YouCompleteMe编译时，加上“--system-libclang”参数会报错
 
 安装了clang后，如果出现以下错误，
@@ -31,3 +32,11 @@ cd /usr/lib/llvm-3.x/lib/ && sudo ln -s libclang.so.1 libclang.so
 # OpenSUSE (x取决于clang版本)
 cd /usr/lib64/ && sudo ln -s libclang.so.3.x libclang.so
 ```
+
+#### Javascript代码补全
+
+TODO
+
+#### Eclim代码补全
+
+TODO
