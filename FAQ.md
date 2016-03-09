@@ -33,9 +33,23 @@ cd /usr/lib/llvm-3.x/lib/ && sudo ln -s libclang.so.1 libclang.so
 cd /usr/lib64/ && sudo ln -s libclang.so.3.x libclang.so
 ```
 
-#### Javascript代码补全
+#### Javascript代码无法自动补全
 
-TODO
+Javascript代码无法自动补全，并提示以下错误：
+
+```
+RuntimeError: Warning: Unable to detect a .tern-project file in the hierarchy before xxxxx and no global .tern-config file was found. This is required for accurate JavaScript completion. Please see the User Guide for details.
+```
+
+解决方法：在js代码目录下，创建文件.tern-project，内容如下：
+
+```json
+{
+        "plugins": {
+                "node": {}
+        }
+}
+```
 
 #### Eclim代码补全
 
