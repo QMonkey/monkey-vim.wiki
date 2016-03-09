@@ -48,7 +48,8 @@ RuntimeError: Warning: Unable to detect a .tern-project file in the hierarchy be
     "ecmaVersion": 6,
     "libs": [
         "browser",
-        "jquery"
+        "jquery",
+        "underscore"
     ],
     "loadEagerly": [
         "path/to/your/js/**/*.js"
