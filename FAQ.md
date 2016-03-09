@@ -41,7 +41,7 @@ Javascript代码无法自动补全，并提示以下错误：
 RuntimeError: Warning: Unable to detect a .tern-project file in the hierarchy before xxxxx and no global .tern-config file was found. This is required for accurate JavaScript completion. Please see the User Guide for details.
 ```
 
-解决方法：在js代码目录下，创建文件.tern-project，内容如下（根据需要进行相应调整）：
+解决方法：在js项目根目录，创建文件.tern-project，内容如下（根据需要进行相应调整）：
 
 ```json
 {
