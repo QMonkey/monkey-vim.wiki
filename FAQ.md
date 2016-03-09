@@ -1,7 +1,7 @@
-#### YouCompleteMe无法补全某些C/C++头文件
+#### YouCompleteMe cannot complete some standard C/C++ headers
 
-需要对~/.vim/bundle/YouCompleteMe/third_party/ycmd/cpp/ycm/.ycm_extra_conf.py文件进行配置。
-在.ycm_extra_conf.py的flags数组中加入头文件对应的全路径。例如：
+You need to add full paths of your headers to your "~/.vim/bundle/YouCompleteMe/third_party/ycmd/cpp/ycm/.ycm_extra_conf.py" file.
+For example:
 
 ```python
 '-isystem',
@@ -10,9 +10,9 @@
 '/usr/include/c++/4.8'
 ```
 
-#### YouCompleteMe编译时，加上“--system-libclang”参数会报错
+#### Fail to compile YouCompleteMe if "--system-libclang" option is added
 
-安装了clang后，如果出现以下错误，
+If you have installed clang, and the error below still occurs
 
 ```
 CMake Error: The following variables are used in this project, but they are set to NOTFOUND.
@@ -23,25 +23,25 @@ TEMP
 -- Configuring incomplete, errors occurred!
 ```
 
-请执行以下命令：
+Please run shell command below:
 
 ```sh
-# Ubuntu (x取决于clang版本)
+# Ubuntu ("x" depends on your clang version)
 cd /usr/lib/llvm-3.x/lib/ && sudo ln -s libclang.so.1 libclang.so
 
-# OpenSUSE (x取决于clang版本)
+# OpenSUSE ("x" depends on your clang version)
 cd /usr/lib64/ && sudo ln -s libclang.so.3.x libclang.so
 ```
 
-#### Javascript代码无法自动补全
+#### Cannot complete javascript code
 
-Javascript代码无法自动补全，并提示以下错误：
+If monkey-vim cannot complete javascript code, and the error below occurs
 
 ```
 RuntimeError: Warning: Unable to detect a .tern-project file in the hierarchy before xxxxx and no global .tern-config file was found. This is required for accurate JavaScript completion. Please see the User Guide for details.
 ```
 
-解决方法：在js项目根目录，创建文件.tern-project，内容如下（根据需要进行相应调整）：
+You should create ".tern-project" file to your js project root. And then add below config to your ".tern-project" file.
 
 ```json
 {
@@ -74,8 +74,8 @@ RuntimeError: Warning: Unable to detect a .tern-project file in the hierarchy be
 }
 ```
 
-更多plugins选项，请参考[这里](http://ternjs.net/doc/manual.html#plugins)
+For a list of possible plugins, refer [here](http://ternjs.net/doc/manual.html#plugins)
 
-#### Java, Ruby, PHP代码无法自动补全
+#### Cannot complete Java, Ruby, PHP code
 
-Java, Ruby, PHP代码采用Eclim插件进行补全，如果遇到代码无法自动补全，请参考[这里](http://eclim.org/faq.html#i-m-editing-a-java-python-php-etc-file-and-code-completion-doesn-t-work)
+Refer [here](http://eclim.org/faq.html#i-m-editing-a-java-python-php-etc-file-and-code-completion-doesn-t-work) if monkey-vim cannot complete Java, Ruby or PHP code.
