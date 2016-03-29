@@ -75,7 +75,3 @@ You should create ".tern-project" file to your js project root. And then add bel
 ```
 
 For a list of possible plugins, refer [here](http://ternjs.net/doc/manual.html#plugins)
-
-#### Cannot complete Java, Ruby, PHP code
-
-Refer [here](http://eclim.org/faq.html#i-m-editing-a-java-python-php-etc-file-and-code-completion-doesn-t-work) if monkey-vim cannot complete Java, Ruby or PHP code.
