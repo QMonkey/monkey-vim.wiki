@@ -75,7 +75,3 @@ RuntimeError: Warning: Unable to detect a .tern-project file in the hierarchy be
 ```
 
 更多plugins选项，请参考[这里](http://ternjs.net/doc/manual.html#plugins)
-
-#### Java, Ruby, PHP代码无法自动补全
-
-Java, Ruby, PHP代码采用Eclim插件进行补全，如果遇到代码无法自动补全，请参考[这里](http://eclim.org/faq.html#i-m-editing-a-java-python-php-etc-file-and-code-completion-doesn-t-work)
