@@ -1,4 +1,4 @@
-# Install dependences
+### 1.Install dependences
 ```bash
 sudo zypper install python-devel \
                     python3-devel \
@@ -8,7 +8,7 @@ sudo zypper install python-devel \
                     xorg-x11-devel
 ```
 
-# Compile and install
+### 2. Compile and install
 ```bash
 ./configure --with-features=huge \
             --enable-gui=gtk \
