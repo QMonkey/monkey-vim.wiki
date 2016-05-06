@@ -11,7 +11,7 @@ sudo zypper install python-devel \
 ### 2. Compile and install
 ```bash
 ./configure --with-features=huge \
-            --enable-gui=gtk \
+            --enable-gui=gtk2 \
             --enable-multibyte \
             --enable-luainterp=yes \
             --enable-pythoninterp=yes \
