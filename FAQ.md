@@ -10,29 +10,6 @@ For example:
 '/usr/include/c++/4.8'
 ```
 
-#### Fail to compile YouCompleteMe if "--system-libclang" option is added
-
-If you have installed clang, and the error below still occurs
-
-```
-CMake Error: The following variables are used in this project, but they are set to NOTFOUND.
-Please set them or make sure they are set and tested correctly in the CMake files:
-TEMP
-    linked by target "ycm_core" in directory /Users/joe/.vim/bundle/YouCompleteMe/cpp/ycm
-
--- Configuring incomplete, errors occurred!
-```
-
-Please run shell command below:
-
-```sh
-# Ubuntu ("x" depends on your clang version)
-cd /usr/lib/llvm-3.x/lib/ && sudo ln -s libclang.so.1 libclang.so
-
-# OpenSUSE ("x" depends on your clang version)
-cd /usr/lib64/ && sudo ln -s libclang.so.3.x libclang.so
-```
-
 #### Cannot complete javascript code
 
 If monkey-vim cannot complete javascript code, and the error below occurs
