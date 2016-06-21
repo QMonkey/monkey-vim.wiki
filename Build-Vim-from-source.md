@@ -1,14 +1,51 @@
 ### 1.Install dependences
+
+- **Ubuntu**
+
+```bash
+sudo apt-get install libncurses5-dev \
+                     libgnome2-dev \
+                     libgnomeui-dev \
+                     libgtk2.0-dev \
+                     libatk1.0-dev \
+                     libbonoboui2-dev \
+                     libcairo2-dev \
+                     libx11-dev \
+                     libxpm-dev \
+                     libxt-dev \
+                     python-dev \
+                     python3-dev \
+                     ruby-dev \
+                     lua-dev
+```
+
+- **OpenSUSE**
+
 ```bash
 sudo zypper install python-devel \
                     python3-devel \
                     ruby-devel \
                     lua-devel \
                     gtk2-devel \
-                    xorg-x11-devel
+                    xorg-x11-devel \
+                    libXpm-devel \
+                    libXt-devel \
+                    atk-devel \
+                    cairo-devel
+```
+
+- **CentOS**
+
+```bash
+sudo yum install python-devel \
+                 python3-devel \
+                 ruby-devel \
+                 lua-devel \
+                 gtk2-devel
 ```
 
 ### 2. Compile and install
+
 ```bash
 ./configure --with-features=huge \
             --enable-gui=gtk2 \
@@ -19,6 +56,6 @@ sudo zypper install python-devel \
             --enable-rubyinterp=yes \
             --enable-perlinterp=yes \
             --enable-cscope
-make
+make VIMRUNTIMEDIR=/usr/share/vim/vim74
 sudo make install
 ```
