@@ -44,6 +44,7 @@ sudo yum install python-devel \
                  lua-devel \
                  ncurses-devel \
                  gtk2-devel \
+                 libX11-devel \
                  libXpm-devel \
                  libXt-devel \
                  atk-devel \
