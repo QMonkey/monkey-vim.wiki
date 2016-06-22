@@ -41,7 +41,11 @@ sudo yum install python-devel \
                  python3-devel \
                  ruby-devel \
                  lua-devel \
-                 gtk2-devel
+                 gtk2-devel \
+                 libXpm-devel \
+                 libXt-devel \
+                 atk-devel \
+                 cairo-devel
 ```
 
 ### 2. Compile and install
