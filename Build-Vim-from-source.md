@@ -51,6 +51,17 @@ sudo yum install python-devel \
                  cairo-devel
 ```
 
+- **Mac**
+
+```bash
+brew install python \
+             python3 \
+             ruby \
+             lua \
+             atk \
+             cairo
+```
+
 ### 2. Compile and install
 
 ```bash
