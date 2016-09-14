@@ -74,6 +74,6 @@ brew install python \
             --enable-rubyinterp=yes \
             --enable-perlinterp=yes \
             --enable-cscope
-make VIMRUNTIMEDIR=/usr/share/vim/vim74
+make VIMRUNTIMEDIR=/usr/share/vim/vim80
 sudo make install
 ```
