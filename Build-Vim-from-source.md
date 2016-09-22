@@ -32,7 +32,8 @@ sudo zypper install python-devel \
                     libXpm-devel \
                     libXt-devel \
                     atk-devel \
-                    cairo-devel
+                    cairo-devel \
+                    clipboard
 ```
 
 - **CentOS**
