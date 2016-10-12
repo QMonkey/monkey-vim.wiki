@@ -43,6 +43,12 @@ sudo yum install python-devel \
                  python3-devel \
                  ruby-devel \
                  lua-devel \
+                 perl \
+                 perl-devel \
+                 perl-ExtUtils-ParseXS \
+                 perl-ExtUtils-XSpp \
+                 perl-ExtUtils-CBuilder \
+                 perl-ExtUtils-Embed \
                  ncurses-devel \
                  gtk2-devel \
                  libX11-devel \
@@ -50,6 +56,8 @@ sudo yum install python-devel \
                  libXt-devel \
                  atk-devel \
                  cairo-devel
+
+sudo ln -s /usr/bin/xsubpp /usr/share/perl5/ExtUtils/xsubpp 
 ```
 
 - **Mac**
