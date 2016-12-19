@@ -1,4 +1,4 @@
-#### Vim 256 colors not work
+#### Vim colors not working properly in terminal
 
 Please add below shell code to your "~/.bashrc" file.
 ```bash
