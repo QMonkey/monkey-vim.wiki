@@ -1,5 +1,6 @@
-####
+#### Vim 256 colors not work
 
+Please add below shell code to your "~/.bashrc" file.
 ```bash
 export TERM=xterm-256color
 ```
