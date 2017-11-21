@@ -16,7 +16,7 @@ sudo apt-get install libncurses5-dev \
                      python-dev \
                      python3-dev \
                      ruby-dev \
-                     lua-dev
+                     lua5.2-dev
 ```
 
 - **OpenSUSE**
