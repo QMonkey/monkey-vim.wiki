@@ -15,6 +15,7 @@ sudo apt-get install libgtk-3-dev \
 	lua5.4 \
 	liblua5.4-dev \
 	perl \
+	libperl-dev \
 	ruby \
 	ruby-dev
 ```
