@@ -1,3 +1,3 @@
 Welcome to the monkey-vim wiki!
 
-* [FAQ](wiki/FAQ)
+* [Build Vim from source](wiki/Build Vim from source)
